@@ -1,0 +1,27 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "dvd",
+  "keywords": [
+    "backend"
+  ],
+  "homepage": "https://github.com/Daksh-soni45/backend#readme",
+  "bugs": {
+    "url": "https://github.com/Daksh-soni45/backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daksh-soni45/backend.git"
+  },
+  "license": "ISC",
+  "author": "Daksh soni",
+  "type": "commonjs",
+  "main": "file.js",
+  "scripts": {
+    "test": "npm start"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "url": "^0.11.4"
+  }
+}
