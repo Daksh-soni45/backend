@@ -8,8 +8,6 @@ app.get("/",(req,res)=>{
     return res.send("Hevvvvllo");
 });
 app.get("/about",(req,res)=>{
-
-
     return res.send("hello "+ req.query.name +req.query.age);
 })
 app.listen(5000,()=>{
