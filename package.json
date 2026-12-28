@@ -18,10 +18,13 @@
   "type": "commonjs",
   "main": "file.js",
   "scripts": {
-    "test": "npm start"
+    "start": "node project_1/server.js",
+    "dev": "nodemon project_1/server.js"
   },
   "dependencies": {
     "express": "^5.3.0",
+    "mongoose": "^9.13.7",
+    "nodemon": "^3.1.14",
     "url": "^0.11.4"
   }
 }

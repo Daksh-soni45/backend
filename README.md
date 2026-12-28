@@ -27,6 +27,10 @@ I recently started learning backend development and created this repository to d
 
 This repository contains practice files, code snippets, and experiments related to backend development.
 
+## ▶️ Run the server
+
+From the repository root, run `npm install` once, then use `npm run dev` to start the server with nodemon and automatically restart it when files change. Use `npm start` to start the server without nodemon.
+
 ## 🎯 Goal
 
 My goal is to strengthen my backend development fundamentals, understand how things work behind the scenes, and gradually build real-world backend projects.
