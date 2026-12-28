@@ -1,5 +1,4 @@
 const express=require('express');
-const users=require("./MOCK_DATA.json");
 const fs=require('fs');
 const path=require('path');
 const app=express();
@@ -48,23 +47,24 @@ app.use((req,res,next)=>{
 })
 
 //routes
-app.get('/users',(req,res)=>{
+app.get('/users',async(req,res)=>{
+    const allDbusers=await User.find({});
     const html=`<ul>
-       ${users.map(user =>`<li>${user.first_name}</li>`)}
+       ${allDbusers.map(user =>`<li>${user.firstName}-${user.email}</li>`)}
     </ul>`
     res.send(html);
 })
 
-app.get('/api/users',(req,res)=>{
-    console.log("request")
-    return res.json(users);
+app.get('/api/users',async(req,res)=>{
+    const allDbusers=await User.find({});
+    return res.json(allDbusers);
 })
 
-app.get('/api/users/:id',(req,res)=>{
-    const idi=Number(req.params.id);
-    const user=users.find((user)=>{
-       return  user.id==idi;
-    });
+app.get('/api/users/:id',async(req,res)=>{
+
+    const user= await User.findById(req.params.id);
+    if(!user)return res.status(404).json({error:"user not available"}
+    );
     return res.json(user);
 })
 
